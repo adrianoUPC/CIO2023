@@ -1,0 +1,10 @@
+# Results will be saved here
+
+This directory contains output from the optimization:
+- Consumption profile plots
+- Price and emission visualizations
+- Baseline vs optimized comparisons
+- Metrics CSV files
+- Sensitivity analysis results
+
+Run `python main.py` to generate results.
